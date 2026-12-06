@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andidwisastro37-ctrl.github.io/Praktikum-13/sitemap.xml
